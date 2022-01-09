@@ -7,6 +7,6 @@ Membre du projet:
 * BOUMAHREZ Ouijdane
 
 Rapport des séances:
-* [Séance 1](/Loiclevet/PROJ531/blob/main/Seance%201%20Fiche%20de%20Suivi.docx?raw=true)
+* [Séance 1](/Loiclevet/PROJ531/blob/main/Rapports%20S%C3%A9ances/Seance%201%20Fiche%20de%20Suivi.pdf)
 
 
